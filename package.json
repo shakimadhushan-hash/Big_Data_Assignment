@@ -1,0 +1,26 @@
+{
+  "name": "kafka-order-processing-system",
+  "version": "1.0.0",
+  "description": "Kafka-based order processing system with Avro serialization, real-time aggregation, retry logic, and DLQ",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "producer": "node src/producer.js",
+    "consumer": "node src/consumer.js",
+    "start": "npm run producer & npm run consumer"
+  },
+  "keywords": [
+    "kafka",
+    "avro",
+    "nodejs",
+    "real-time",
+    "big-data"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "kafkajs": "^2.2.4",
+    "avsc": "^5.7.7",
+    "dotenv": "^16.3.1"
+  }
+}
